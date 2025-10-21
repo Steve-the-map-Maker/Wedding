@@ -1,15 +1,17 @@
 import React, { useEffect, useMemo, useState } from 'react';
 
+const BASE = import.meta.env.BASE_URL || '/';
+
 function toSrcSets(list, id) {
 	const webps = list.filter(x => x.format === 'webp').sort((a,b)=>a.width-b.width);
 	const jpgs = list.filter(x => x.format === 'jpg').sort((a,b)=>a.width-b.width);
 	return {
-		webp: webps.map(x => `/gallery/${x.file} ${x.width}w`).join(', '),
-		jpg: jpgs.map(x => `/gallery/${x.file} ${x.width}w`).join(', '),
+		webp: webps.map(x => `${BASE}gallery/${x.file} ${x.width}w`).join(', '),
+		jpg: jpgs.map(x => `${BASE}gallery/${x.file} ${x.width}w`).join(', '),
 		alt: id,
-		largestWebp: webps.length ? `/gallery/${webps[webps.length-1].file}` : undefined,
-		largestJpg: jpgs.length ? `/gallery/${jpgs[jpgs.length-1].file}` : undefined,
-		thumb: webps.length ? `/gallery/${webps[0].file}` : (jpgs[0] ? `/gallery/${jpgs[0].file}` : undefined),
+		largestWebp: webps.length ? `${BASE}gallery/${webps[webps.length-1].file}` : undefined,
+		largestJpg: jpgs.length ? `${BASE}gallery/${jpgs[jpgs.length-1].file}` : undefined,
+		thumb: webps.length ? `${BASE}gallery/${webps[0].file}` : (jpgs[0] ? `${BASE}gallery/${jpgs[0].file}` : undefined),
 	};
 }
 
@@ -18,8 +20,7 @@ export default function PhotoGallery() {
 	const [active, setActive] = useState(null);
 
 		useEffect(() => {
-			const base = import.meta.env.BASE_URL || '/';
-			fetch(`${base}gallery/index.json`)
+			fetch(`${BASE}gallery/index.json`)
 			.then(r => r.json())
 			.then(setIndex)
 			.catch(() => setIndex({}));

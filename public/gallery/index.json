@@ -273,48 +273,6 @@
       "format": "jpg"
     }
   ],
-  "IMG_1806": [
-    {
-      "file": "IMG_1806-480.webp",
-      "width": 480,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_1806-480.jpg",
-      "width": 480,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_1806-768.webp",
-      "width": 768,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_1806-768.jpg",
-      "width": 768,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_1806-1200.webp",
-      "width": 1200,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_1806-1200.jpg",
-      "width": 1200,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_1806-1800.webp",
-      "width": 1800,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_1806-1800.jpg",
-      "width": 1800,
-      "format": "jpg"
-    }
-  ],
   "IMG_2449": [
     {
       "file": "IMG_2449-480.webp",
@@ -483,48 +441,6 @@
       "format": "jpg"
     }
   ],
-  "IMG_4422": [
-    {
-      "file": "IMG_4422-480.webp",
-      "width": 480,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4422-480.jpg",
-      "width": 480,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4422-768.webp",
-      "width": 768,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4422-768.jpg",
-      "width": 768,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4422-1200.webp",
-      "width": 1200,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4422-1200.jpg",
-      "width": 1200,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4422-1800.webp",
-      "width": 1800,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4422-1800.jpg",
-      "width": 1800,
-      "format": "jpg"
-    }
-  ],
   "IMG_4669": [
     {
       "file": "IMG_4669-480.webp",
@@ -563,48 +479,6 @@
     },
     {
       "file": "IMG_4669-1800.jpg",
-      "width": 1800,
-      "format": "jpg"
-    }
-  ],
-  "IMG_4756": [
-    {
-      "file": "IMG_4756-480.webp",
-      "width": 480,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4756-480.jpg",
-      "width": 480,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4756-768.webp",
-      "width": 768,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4756-768.jpg",
-      "width": 768,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4756-1200.webp",
-      "width": 1200,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4756-1200.jpg",
-      "width": 1200,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4756-1800.webp",
-      "width": 1800,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4756-1800.jpg",
       "width": 1800,
       "format": "jpg"
     }
