@@ -38,6 +38,30 @@ Notes:
 - On macOS, HEIC/HEIF are converted to JPEG via `sips` before resizing. Other formats are handled directly by `sharp`.
 - The gallery reads `public/gallery/index.json`. If you add new images to `pics/`, re‑run the optimize script.
 
+## Development workflow
+
+- main = production (auto‑deploys via GitHub Actions to Pages)
+- develop and feature/* = dev branches (no deploy).
+
+Recommended:
+1. `git checkout -b feature/my-change` (from `develop`)
+2. `npm run dev` to work locally at http://localhost:5173
+3. Push and open a PR → CI runs lint/build (no deploy)
+4. Merge to `develop` as you iterate; when ready for production, open a PR from `develop` → `main`.
+
+### Environment variables
+
+Vite exposes only variables prefixed with `VITE_`.
+
+- `.env.example` – template; copy to `.env.development` for local
+- `.env.development` – local overrides (git‑ignored)
+- `.env.production` – optional prod overrides (not required)
+
+### VS Code helpers
+
+- `.vscode/tasks.json`: `dev`, `build`, `optimize-images`
+- `.vscode/launch.json`: "Vite dev server" debug launcher
+
 ## Project structure (high‑level)
 
 - `index.html` – HTML shell with fonts
