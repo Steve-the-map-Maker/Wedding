@@ -483,48 +483,6 @@
       "format": "jpg"
     }
   ],
-  "IMG_4874": [
-    {
-      "file": "IMG_4874-480.webp",
-      "width": 480,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4874-480.jpg",
-      "width": 480,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4874-768.webp",
-      "width": 768,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4874-768.jpg",
-      "width": 768,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4874-1200.webp",
-      "width": 1200,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4874-1200.jpg",
-      "width": 1200,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_4874-1800.webp",
-      "width": 1800,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_4874-1800.jpg",
-      "width": 1800,
-      "format": "jpg"
-    }
-  ],
   "IMG_4973": [
     {
       "file": "IMG_4973-480.webp",
