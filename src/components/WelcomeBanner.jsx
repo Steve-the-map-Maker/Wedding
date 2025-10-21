@@ -9,7 +9,21 @@ export default function WelcomeBanner({ imageSrc, welcomeText }) {
 		<div className="relative min-h-[110vh] w-full overflow-hidden">
 			<div
 				className="absolute inset-0 bg-cover bg-center"
-				style={{ backgroundImage: `url(${imageSrc})` }}
+				style={{ backgroundImage: (() => {
+					try {
+						if (imageSrc.endsWith('-1800.webp')) {
+							const base = imageSrc.replace('-1800.webp', '');
+							const webp1x = `${base}-1200.webp`;
+							const webp2x = `${base}-1800.webp`;
+							const jpg1x = `${base}-1200.jpg`;
+							const jpg2x = `${base}-1800.jpg`;
+							return `image-set(url('${webp1x}') 1x type('image/webp'), url('${webp2x}') 2x type('image/webp'), url('${jpg1x}') 1x type('image/jpeg'), url('${jpg2x}') 2x type('image/jpeg'))`;
+						}
+					} catch (e) {
+						// ignore parse errors and fall back to plain url()
+					}
+					return `url(${imageSrc})`;
+				})() }}
 			/>
 			<div className="absolute inset-0 bg-plum-purple/40 mix-blend-multiply" />
 

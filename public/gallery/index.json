@@ -1113,6 +1113,90 @@
       "format": "jpg"
     }
   ],
+  "backSave": [
+    {
+      "file": "backSave-480.webp",
+      "width": 480,
+      "format": "webp"
+    },
+    {
+      "file": "backSave-480.jpg",
+      "width": 480,
+      "format": "jpg"
+    },
+    {
+      "file": "backSave-768.webp",
+      "width": 768,
+      "format": "webp"
+    },
+    {
+      "file": "backSave-768.jpg",
+      "width": 768,
+      "format": "jpg"
+    },
+    {
+      "file": "backSave-1200.webp",
+      "width": 1200,
+      "format": "webp"
+    },
+    {
+      "file": "backSave-1200.jpg",
+      "width": 1200,
+      "format": "jpg"
+    },
+    {
+      "file": "backSave-1800.webp",
+      "width": 1800,
+      "format": "webp"
+    },
+    {
+      "file": "backSave-1800.jpg",
+      "width": 1800,
+      "format": "jpg"
+    }
+  ],
+  "frontSave": [
+    {
+      "file": "frontSave-480.webp",
+      "width": 480,
+      "format": "webp"
+    },
+    {
+      "file": "frontSave-480.jpg",
+      "width": 480,
+      "format": "jpg"
+    },
+    {
+      "file": "frontSave-768.webp",
+      "width": 768,
+      "format": "webp"
+    },
+    {
+      "file": "frontSave-768.jpg",
+      "width": 768,
+      "format": "jpg"
+    },
+    {
+      "file": "frontSave-1200.webp",
+      "width": 1200,
+      "format": "webp"
+    },
+    {
+      "file": "frontSave-1200.jpg",
+      "width": 1200,
+      "format": "jpg"
+    },
+    {
+      "file": "frontSave-1800.webp",
+      "width": 1800,
+      "format": "webp"
+    },
+    {
+      "file": "frontSave-1800.jpg",
+      "width": 1800,
+      "format": "jpg"
+    }
+  ],
   "malabu": [
     {
       "file": "malabu-480.webp",
