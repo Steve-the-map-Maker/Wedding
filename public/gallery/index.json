@@ -923,48 +923,6 @@
       "format": "jpg"
     }
   ],
-  "IMG_6160": [
-    {
-      "file": "IMG_6160-480.webp",
-      "width": 480,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_6160-480.jpg",
-      "width": 480,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_6160-768.webp",
-      "width": 768,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_6160-768.jpg",
-      "width": 768,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_6160-1200.webp",
-      "width": 1200,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_6160-1200.jpg",
-      "width": 1200,
-      "format": "jpg"
-    },
-    {
-      "file": "IMG_6160-1800.webp",
-      "width": 1800,
-      "format": "webp"
-    },
-    {
-      "file": "IMG_6160-1800.jpg",
-      "width": 1800,
-      "format": "jpg"
-    }
-  ],
   "IMG_6942": [
     {
       "file": "IMG_6942-480.webp",
