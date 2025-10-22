@@ -119,10 +119,21 @@ async function processImage(file) {
 
 async function main() {
   await ensureDir(OUT_DIR);
+  // Optional config with exclude list
+  let config = { exclude: [] };
+  try {
+    const raw = await fs.readFile(path.join(ROOT, 'gallery.config.json'), 'utf8');
+    config = JSON.parse(raw);
+  } catch (_) {}
   const limitArgIndex = process.argv.indexOf('--limit');
   const limit = limitArgIndex > -1 ? Number(process.argv[limitArgIndex + 1]) : Infinity;
 
-  const images = await listImages(SRC_DIR);
+  const images = (await listImages(SRC_DIR)).filter(name => {
+    const base = baseNameNoExt(name);
+    // support excluding by original base or by normalized id (spaces -> hyphens)
+    const id = base.replace(/\s+/g, '-');
+    return !config.exclude.includes(base) && !config.exclude.includes(id);
+  });
   if (!images.length) {
     console.log('No images found in', path.relative(ROOT, SRC_DIR));
     return;

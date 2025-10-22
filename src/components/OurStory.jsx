@@ -11,7 +11,7 @@ const timeline = [
 		text: 'Between a busy ski season schedule, cozy nights off the mountain, and lots of laughter, we started to realize this was turning into something special.',
 	},
 	{
-		year: 'Spring 2023',
+		year: 'Spring - Fall 2023',
 		title: 'Adventures Together',
 		text: 'We started traveling and exploring new places, sharing meals, and making memories. Time flew by when we were together.',
 	},
