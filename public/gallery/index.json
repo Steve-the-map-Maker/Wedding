@@ -83,6 +83,28 @@
       "format": "jpg"
     }
   ],
+  "Gemini_Generated_Image_34z1ow34z1ow34z1": [
+    {
+      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-480.webp",
+      "width": 480,
+      "format": "webp"
+    },
+    {
+      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-480.jpg",
+      "width": 480,
+      "format": "jpg"
+    },
+    {
+      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-768.webp",
+      "width": 768,
+      "format": "webp"
+    },
+    {
+      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-768.jpg",
+      "width": 768,
+      "format": "jpg"
+    }
+  ],
   "IMG_0307": [
     {
       "file": "IMG_0307-480.webp",
