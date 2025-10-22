@@ -83,28 +83,6 @@
       "format": "jpg"
     }
   ],
-  "Gemini_Generated_Image_34z1ow34z1ow34z1": [
-    {
-      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-480.webp",
-      "width": 480,
-      "format": "webp"
-    },
-    {
-      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-480.jpg",
-      "width": 480,
-      "format": "jpg"
-    },
-    {
-      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-768.webp",
-      "width": 768,
-      "format": "webp"
-    },
-    {
-      "file": "Gemini_Generated_Image_34z1ow34z1ow34z1-768.jpg",
-      "width": 768,
-      "format": "jpg"
-    }
-  ],
   "IMG_0307": [
     {
       "file": "IMG_0307-480.webp",
@@ -983,6 +961,90 @@
     },
     {
       "file": "IMG_6160-1800.jpg",
+      "width": 1800,
+      "format": "jpg"
+    }
+  ],
+  "IMG_6942": [
+    {
+      "file": "IMG_6942-480.webp",
+      "width": 480,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6942-480.jpg",
+      "width": 480,
+      "format": "jpg"
+    },
+    {
+      "file": "IMG_6942-768.webp",
+      "width": 768,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6942-768.jpg",
+      "width": 768,
+      "format": "jpg"
+    },
+    {
+      "file": "IMG_6942-1200.webp",
+      "width": 1200,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6942-1200.jpg",
+      "width": 1200,
+      "format": "jpg"
+    },
+    {
+      "file": "IMG_6942-1800.webp",
+      "width": 1800,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6942-1800.jpg",
+      "width": 1800,
+      "format": "jpg"
+    }
+  ],
+  "IMG_6944": [
+    {
+      "file": "IMG_6944-480.webp",
+      "width": 480,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6944-480.jpg",
+      "width": 480,
+      "format": "jpg"
+    },
+    {
+      "file": "IMG_6944-768.webp",
+      "width": 768,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6944-768.jpg",
+      "width": 768,
+      "format": "jpg"
+    },
+    {
+      "file": "IMG_6944-1200.webp",
+      "width": 1200,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6944-1200.jpg",
+      "width": 1200,
+      "format": "jpg"
+    },
+    {
+      "file": "IMG_6944-1800.webp",
+      "width": 1800,
+      "format": "webp"
+    },
+    {
+      "file": "IMG_6944-1800.jpg",
       "width": 1800,
       "format": "jpg"
     }
