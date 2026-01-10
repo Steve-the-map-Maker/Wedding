@@ -23,7 +23,7 @@ const activities = [
 			Time: '5-8 pm',
 			Dress: 'Resort Casual',
 			Link: 'https://www.castawaycafe.com/',
-			MoreText: "Please Join us at the Castaway Cafe` from 5-8pm for a fun evening of drinks and light Hors d'oeuvre. The Castaway Cafe is located near the Sheraton."
+			MoreText: "Please Join us at the Castaway Cafe from 5-8pm for a fun evening of drinks and light Hors d'oeuvre. The Castaway Cafe is located near the Sheraton."
 		}
 	},
 	{
@@ -65,7 +65,6 @@ export default function Activities() {
 	return (
 		<div className="mx-auto max-w-7xl">
 			<h2 className="font-display text-3xl md:text-4xl text-plum-purple mb-6 text-center">Activities</h2>
-			<p className="text-center text-base md:text-lg text-gray-700 mb-8">More information to come.</p>
 			<div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 items-start">
 				{activities.map((a, index) => {
 					const isExpanded = !!expandedIndices[index];
