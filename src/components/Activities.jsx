@@ -23,7 +23,7 @@ const activities = [
 			Time: '5-8 pm',
 			Dress: 'Resort Casual',
 			Link: 'https://www.castawaycafe.com/',
-			MoreText: "Please Join us at the Castaway Cafe from 5-8pm for a fun evening of drinks and light Hors d'oeuvre. The Castaway Cafe is located near the Sheraton."
+			MoreText: "Please Join us at the Castaway Cafe from 5-8pm for a fun evening of drinks and light hors d'oeuvre. The Castaway Cafe is located near the Sheraton."
 		}
 	},
 	{
