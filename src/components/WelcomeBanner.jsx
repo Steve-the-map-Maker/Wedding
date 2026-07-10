@@ -36,7 +36,7 @@ export default function WelcomeBanner({ imageSrc, welcomeText }) {
 				</p>
 
 				<div className="mt-6 w-full max-w-2xl">
-					<Countdown targetDate={new Date('2026-07-18T00:00:00Z')} />
+					<Countdown targetDate={new Date('2026-07-18T17:45:00-10:00')} />
 				</div>
 
 				<div className="mt-8 w-full max-w-lg text-center">

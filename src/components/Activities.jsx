@@ -3,14 +3,18 @@ import React, { useState } from 'react';
 const activities = [
 	{
 		title: 'Golf',
-		time: 'Mid Day',
-		desc: 'Friday July 17th @ Kaanapali Golf Courses',
+		time: '10:00 am',
+		desc: "Friday July 17th @ Royal Ka'anapali Golf Course",
 		extendedInfo: {
 			When: 'Friday July 17th',
-			Where: 'Kaanapali Golf Courses',
-			Time: 'Mid Day',
+			Where: "Royal Ka'anapali Golf Course",
+			Time: '3 tee times starting at 10:00 am',
+			Arrival: 'Please arrive between 9:00 - 9:30 am to check in and warm up.',
+			Rentals: 'Club rentals are $85 plus tax.',
+			Address: '2290 Kaanapali Pkwy, Lahaina HI 96761',
+			GettingThere: 'The course is a 15 minute walk from the Sheraton.',
 			Link: 'https://www.kaanapaligolfcourses.com/',
-			MoreText: 'If you are a golfer and wish to play a round with the groom, an email will be sent out a bit before the wedding to get times and groups set up.'
+			MoreText: 'Golfers should plan to arrive early enough to get settled before the first group heads out.'
 		}
 	},
 	{
@@ -29,11 +33,11 @@ const activities = [
 	{
 		title: 'Reception',
 		desc: 'Saturday July 18th @ Sheraton',
-		time: 'Evening',
+		time: '5:45 pm',
 		extendedInfo: {
 			When: 'Saturday July 18th',
 			Where: 'Sheraton',
-			Time: 'Evening',
+			Time: '5:45 pm',
 			Dress: 'Island Chic / Tropical Cocktail Attire',
 			MoreText: 'This is the MAIN EVENT'
 		}
@@ -45,7 +49,7 @@ const activities = [
 		extendedInfo: {
 			When: 'Sunday July 19th',
 			Where: 'Sheraton',
-			Time: 'Morning',
+			Time: '9:00 am',
 			Dress: "Casual - please don't show up in the prior nights attire 🙂",
 			MoreText: "Join us for a morning after brunch to celebrate a wonderful reception and a thank you for helping make our day special."
 		}
@@ -91,6 +95,10 @@ export default function Activities() {
 									{a.extendedInfo.When && <p><strong>When:</strong> {a.extendedInfo.When}</p>}
 									{a.extendedInfo.Where && <p><strong>Where:</strong> {a.extendedInfo.Where}</p>}
 									{a.extendedInfo.Time && <p><strong>Time:</strong> {a.extendedInfo.Time}</p>}
+									{a.extendedInfo.Arrival && <p><strong>Arrival:</strong> {a.extendedInfo.Arrival}</p>}
+									{a.extendedInfo.Rentals && <p><strong>Rentals:</strong> {a.extendedInfo.Rentals}</p>}
+									{a.extendedInfo.Address && <p><strong>Address:</strong> {a.extendedInfo.Address}</p>}
+									{a.extendedInfo.GettingThere && <p><strong>Getting there:</strong> {a.extendedInfo.GettingThere}</p>}
 									{a.extendedInfo.Dress && <p><strong>Dress:</strong> {a.extendedInfo.Dress}</p>}
 									{a.extendedInfo.Link && (
 										<p>
